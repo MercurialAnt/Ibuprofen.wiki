@@ -1,2 +1,2 @@
 Welcome to the Ibuprofen wiki!
-![](https://imgur.com/a/7XJ6owr)
+![flow](https://imgur.com/a/7XJ6owr)
